@@ -2,7 +2,7 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/cwaves)](https://pypi.org/project/cwaves/)
 [![Build / tests / linters](https://github.com/s1tools/CWAVES/actions/workflows/build.yml/badge.svg)](https://github.com/s1tools/CWAVES/actions/workflows/build.yml)
-[![Test coverage](https://codecov.io/gh/s1tools/CWAVES/branch/main/graph/badge.svg)](https://codecov.io/gh/s1tools/CWAVES)
+[![Test coverage](https://codecov.io/gh/s1tools/CWAVES/branch/master/graph/badge.svg)](https://codecov.io/gh/s1tools/CWAVES)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -23,6 +23,13 @@ Gegenbauer polynomials (wavenumber direction, the orthonormalisation of
 Gradshteyn & Ryzhik 7.313) and harmonic functions (angle direction), weighted by
 the Jacobian of the wavenumber mapping. Read the
 [limits and implementation choices](docs/limits.rst) before use.
+
+This implementation is jointly performed by CLS (A. Benchaabane) and IFREMER
+(A. Grouazel) as part of the Sentinel-1 Mission Performance Cluster (SAR-MPC)
+project funded by ESA. It merges the preliminary implementations performed
+separately by CLS and IFREMER. The CWAVE features are used as input of the ML
+models made available by SAR-MPC in the AUX_ML2 auxiliary files published on
+[sar-mpc.eu](https://sar-mpc.eu).
 
 ## Installation
 
